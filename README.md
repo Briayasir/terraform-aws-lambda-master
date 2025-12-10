@@ -928,11 +928,6 @@ You can also pass additional positional arguments to pytest which is used to run
 tox -e py -- -vvv
 ```
 
-## Authors
-
-Module managed by [Anton Babenko](https://github.com/antonbabenko). Check out [serverless.tf](https://serverless.tf) to learn more about doing serverless with Terraform.
-
-Please reach out to [Betajob](https://www.betajob.com/) if you are looking for commercial support for your Terraform, AWS, or serverless project.
 
 ## License
 
